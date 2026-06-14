@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Quiz App</title>
+        <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/> -->
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+
+        <!-- main layout -->
+        <div id="layout">
+
+            <!-- LEFT PANEL -->
+            <div id="left-panel">
+                <div class="side-card">
+                    <h3>📊 Score Tracker</h3>
+                    <div class="score-item">
+                        <span>Correct</span>
+                        <span id="correct-count">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span>Wrong</span>
+                        <span id="wrong-count">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span>Remaining</span>
+                        <span id="remaining-count">10</span>
+                    </div>
+                    <div id="score-visual">
+                        <div id="score-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- QUIZ CARD -->
+            <div id="container">
+
+                <!-- start screen -->
+                <div id="start-screen">
+                    <h1>🧠 Quiz App</h1>
+                    <p>Test your knowledge with 10 questions!</p>
+                    <button id="start-btn">Start Quiz</button>
+                </div>
+
+                <!-- question screen -->
+                <div id="question-screen" class="hidden">
+                    <div id="progress-bar">
+                        <div id="progress-fill"></div>
+                    </div>
+                    <p id="question-number">Question 1 of 10</p>
+                    <h2 id="question-text">Question goes here</h2>
+                    <div id="options-container"></div>
+                </div>
+
+                <!-- result screen -->
+                <div id="result-screen" class="hidden">
+                    <h1 id="result-emoji">🎉</h1>
+                    <h2 id="result-title">Great job!</h2>
+                    <p id="result-score">You scored 8/10</p>
+                    <button id="restart-btn">Play Again</button>
+                </div>
+
+            </div>
+
+            <!-- RIGHT PANEL -->
+            <div id="right-panel">
+                <div class="side-card">
+                    <h3>⏱️ Time Left</h3>
+                    <div id="timer-circle">
+                        <span id="timer-count">15</span>
+                    </div>
+                    <p id="timer-label">seconds per question</p>
+                </div>
+            </div>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
